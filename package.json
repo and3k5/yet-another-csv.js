@@ -8,15 +8,16 @@
     "types": "dist/types.d.ts",
     "scripts": {
         "watch": "parcel watch",
-        "build": "parcel build"
+        "build": "parcel build",
+        "format": "npx prettier --write ."
     },
     "keywords": [],
     "author": "",
     "license": "ISC",
     "type": "commonjs",
     "files": [
-      "dist/*",
-      "dist/**/*"
+        "dist/*",
+        "dist/**/*"
     ],
     "devDependencies": {
         "@eslint/css": "^0.14.1",
